@@ -75,7 +75,7 @@ class YTdownloader(UserInteraction):
             for read in r:
                 dict_cache = json.loads(read)
                 self.cache.add(dict_cache['url'])
-            print("Done Read",self.cache)
+            #print("Done Read",self.cache)
                                 
     def hook(self,d):        
         if d['status'] == 'finished':
